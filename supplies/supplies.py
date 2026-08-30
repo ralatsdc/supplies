@@ -241,7 +241,7 @@ def main():
     parser.add_argument(
         "-i",
         "--inventory-filename",
-        default="../resources/inventory-2026-07-31.csv",
+        default="../resources/inventory-2026-08-30.csv",
         help="the inventory filename",
     )
     args = parser.parse_args()
@@ -303,6 +303,7 @@ def main():
                     "condiments",
                     "pasta",
                     "international",
+                    "cereal",
                     "baking",
                     "pharmacy",
                     "paper",
